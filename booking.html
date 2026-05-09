@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Royal Spa Dashboard</title>
+<link rel="stylesheet" href="booking.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+  <div class="sidebar">
+
+    <h2>🌿 Royal Spa</h2>
+
+    <a href="#">🏠 Dashboard</a>
+    <a href="#">📅 Book</a>
+    <a href="#">🧾 History</a>
+    <a href="#">👤 Profile</a>
+
+    <button class="logout-btn" onclick="logout()">Logout</button>
+
+  </div>
+
+  <div class="main">
+
+    <div class="topbar">
+      <h1 id="welcomeUser">Welcome 👋</h1>
+    </div>
+
+    <div class="cards">
+
+      <div class="card-box">
+        <h3>Total Bookings</h3>
+        <p>--</p>
+      </div>
+
+      <div class="card-box">
+        <h3>Favorite Service</h3>
+        <p>Swedish Massage</p>
+      </div>
+
+      <div class="card-box">
+        <h3>Therapist</h3>
+        <p>Anna</p>
+      </div>
+
+    </div>
+
+    <div class="booking-card">
+
+      <h2>Book Appointment</h2>
+
+      <select id="massageType">
+        <option value="">Select Massage</option>
+        <option>Swedish Massage</option>
+        <option>Thai Massage</option>
+        <option>Deep Tissue</option>
+      </select>
+
+      <input type="date" id="bookingDate">
+      <input type="time" id="bookingTime">
+
+      <select id="therapist">
+        <option value="">Select Therapist</option>
+        <option>Anna</option>
+        <option>Maria</option>
+        <option>John</option>
+      </select>
+
+      <button onclick="bookNow()">Book Now</button>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="booking.js"></script>
+
+</body>
+</html>

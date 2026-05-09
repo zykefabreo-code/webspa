@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Royal Wellness Spa</title>
+<link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- LOGIN -->
+  <div class="card" id="loginCard">
+    <h2>Login</h2>
+
+    <input type="email" id="loginEmail" placeholder="Email">
+    <input type="password" id="loginPassword" placeholder="Password">
+
+    <p id="loginError"></p>
+
+    <button onclick="login()">Login</button>
+
+    <p>No account? <span onclick="showRegister()">Register</span></p>
+  </div>
+
+  <!-- REGISTER -->
+  <div class="card" id="registerCard" style="display:none;">
+    <h2>Register</h2>
+
+    <input type="email" id="regEmail" placeholder="Email">
+    <input type="password" id="regPassword" placeholder="Password">
+
+    <p id="registerError"></p>
+
+    <button onclick="register()">Register</button>
+
+    <p>Already have account? <span onclick="showLogin()">Login</span></p>
+  </div>
+
+  <!-- BOOKING -->
+  <div class="card" id="bookingCard" style="display:none;">
+    <h2>Book Massage</h2>
+
+    <select id="massageType">
+      <option>Swedish</option>
+      <option>Thai</option>
+      <option>Deep Tissue</option>
+    </select>
+
+    <input type="date" id="bookingDate">
+    <input type="time" id="bookingTime">
+
+    <select id="therapist">
+      <option>Anna</option>
+      <option>Maria</option>
+      <option>John</option>
+    </select>
+
+    <button onclick="bookNow()">Book Now</button>
+
+    <p id="bookingMessage"></p>
+  </div>
+
+</div>
+
+<script src="login.js"></script>
+
+</body>
+</html>
